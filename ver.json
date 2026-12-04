@@ -1,0 +1,12 @@
+{
+  "Code": 0,
+  "Msg": "ok",
+  "UpdateStatus": 2,
+  "VersionCode": 35,
+  "VersionName": "1.17.0",
+  "ModifyContent": "1. 新增底部试用模式：30 分钟先试后买，单次申请金额强制上限 0.2\n2. 试用金额三重校验（输入过滤 / 清洗 / 提交前拦截），无法绕过\n3. 新增在线公告与保密教程，后台改清单即可更新，无需发版\n4. 教程页启用系统级防截屏录屏（FLAG_SECURE），截图录屏均为黑屏\n5. 重做强制更新：取消键失效、无跳过按钮、返回键拦截，旧版无法继续使用\n6. 更新清单支持多地址容灾，主地址失败自动切备用\n7. 修复 AmountFilter 构造器签名缺失导致的启动崩溃\n8. 修复强制更新闸门空壳、试用到期过滤器不回退等 6 处逻辑缺陷\n9. OTA 安全加固：清单 HMAC 签名 + APK 签名一致性 + 防降级 + 地址白名单",
+  "DownloadUrl": "https://raw.githubusercontent.com/xfd328/gx/main/app.apk",
+  "ApkSize": 90792,
+  "ApkMd5": "ac6c2ba0b3f0ca2ba5280900690ae1cf",
+  "Sig": "b4147fa2888d6ad8ce01e3c52b2b412e1aa951cc4727f8e2381a60134d3fe84a"
+}
